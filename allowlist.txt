@@ -3,14 +3,14 @@
 # AUTOGENERIERT von build.py - nicht von Hand bearbeiten.
 # Eigene Ausnahmen gehoeren in allowlist-local.txt.
 #
-# Stand:      2026-12-18 10:35 UTC
-# Eintraege:  457
+# Stand:      2026-12-19 10:04 UTC
+# Eintraege:  461
 # Quellen:    2 von 2 erreichbar
 # Quarantaene: 49 Eintraege entfernt (siehe quarantine.txt)
 # Lokal:      0 eigene Eintraege
 #
 # [ok ]   222  https://raw.githubusercontent.com/Naglafarn/Technitium/refs/heads/main/Whitelist-Technitium-2025.txt
-# [ok ]   460  https://raw.githubusercontent.com/zachlagden/Pi-hole-Optimized-Blocklists/refs/heads/main/whitelist.txt
+# [ok ]   464  https://raw.githubusercontent.com/zachlagden/Pi-hole-Optimized-Blocklists/refs/heads/main/whitelist.txt
 
 0.client-channel.google.com
 106c06cd218b007d-b1e8a1331f68446599e96a4b46a050f5.ams.plex.services
@@ -156,6 +156,7 @@ edge-chat.facebook.com
 edge-chat.messenger.com
 edge-mqtt.facebook.com
 edge.api.brightcove.com
+edhrec-cloudflare.com
 eds.xboxlive.com
 entitlement.auth.adobe.com
 ergomech.store
@@ -164,6 +165,7 @@ f005.backblazeb2.com
 f1.media.brightcove.com
 fb.me
 fbcdn.net
+fcheats.com
 fe3.delivery.dsp.mp.microsoft.com.nsatc.net
 firestore.googleapis.com
 fonts.googleapis.com
@@ -189,6 +191,7 @@ gitlab.com
 goo.gl
 googleapis.com
 googleapis.l.google.com
+googlebot.com
 graph.facebook.com
 graph.instagram.com
 graph.whatsapp.com
@@ -312,6 +315,7 @@ products.office.com
 proxy.plex.bz
 proxy.plex.tv
 proxy02.pop.ord.plex.bz
+pubapi.ticketmaster.com
 pubsub.plex.bz
 pubsub.plex.tv
 pumatools.hu

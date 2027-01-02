@@ -3,14 +3,14 @@
 # AUTOGENERIERT von build.py - nicht von Hand bearbeiten.
 # Eigene Ausnahmen gehoeren in allowlist-local.txt.
 #
-# Stand:      2027-01-01 12:51 UTC
-# Eintraege:  657
+# Stand:      2027-01-02 11:31 UTC
+# Eintraege:  667
 # Quellen:    2 von 2 erreichbar
 # Quarantaene: 49 Eintraege entfernt (siehe quarantine.txt)
 # Lokal:      0 eigene Eintraege
 #
 # [ok ]   222  https://raw.githubusercontent.com/Naglafarn/Technitium/refs/heads/main/Whitelist-Technitium-2025.txt
-# [ok ]   660  https://raw.githubusercontent.com/zachlagden/Pi-hole-Optimized-Blocklists/refs/heads/main/whitelist.txt
+# [ok ]   670  https://raw.githubusercontent.com/zachlagden/Pi-hole-Optimized-Blocklists/refs/heads/main/whitelist.txt
 
 0.client-channel.google.com
 106c06cd218b007d-b1e8a1331f68446599e96a4b46a050f5.ams.plex.services
@@ -27,6 +27,7 @@ adpost.com
 ads-a-darwin.hulustream.com
 ads-fa-darwin.hulustream.com
 agego.com
+airspace-cdn.cbsivideo.com
 akamaihd.net
 akamaitechnologies.com
 akamaized.net
@@ -89,6 +90,7 @@ apresolve.spotify.com
 apt.sonarr.tv
 araby.co
 archidekt-cloudflare.com
+as.ns1.cbsivideo.com
 aspnetcdn.com
 assets.adobedtm.com
 assets.locuslabs.com
@@ -193,6 +195,8 @@ detectportal.firefox.com
 dev.virtualearth.net
 device-provisioning.googleapis.com
 device.auth.xboxlive.com
+dg-fa-h1.rspcdn.net
+dg-fa.rspcdn.net
 digitalproserver.com
 directvapplications.hb.omtrdc.net
 directvnow.com
@@ -226,6 +230,7 @@ edhrec-cloudflare.com
 eds.xboxlive.com
 en-academic.com
 ename.net
+entclips.cbsaavideo.com
 entitlement.auth.adobe.com
 ergomech.store
 error-logger.now-plus-prod.aws-cbc.cloud
@@ -515,6 +520,8 @@ sobot.com
 somon.tj
 souqcdn.com
 spclient.wg.spotify.com
+splice-media.paramountplus.com
+splice.paramountplus.com
 split.io
 sportsentry.ne.jp
 ssl.p.jwpcdn.com
@@ -596,6 +603,9 @@ vidtech.cbsinteractive.com
 virtuoussoftware.com
 virustotal.com
 vkontakte.ru
+vod-gcs-cedexis.cbsaavideo.com
+vod.pplus.paramount.tech
+vod.vtg.paramount.tech
 w1.web.whatsapp.com
 w2.web.whatsapp.com
 w3.web.whatsapp.com
